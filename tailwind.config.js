@@ -1,0 +1,1 @@
+export default { content:['./index.html','./src/**/*.jsx'], theme:{ extend:{ colors:{ sol:'#FFC81E', tinta:'#171512', creme:'#FFF8E1' }, fontFamily:{ display:['Fredoka','sans-serif'], corpo:['Nunito','sans-serif'] } } } }
